@@ -1,0 +1,252 @@
+.blog-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 24px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  height: 80px;
+  transition: all 0.3s ease;
+  width: 100%;
+  padding: 0 20px;
+}
+
+/* برند و لوگو */
+.blog-brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-shrink: 0;
+}
+
+.logo {
+  width: 40px;
+  height: 40px;
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-size: 20px;
+}
+
+.blog-title h1 {
+  margin: 0;
+  color: white;
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.blog-title p {
+  margin: 0;
+  color: rgba(255, 255, 255, 0.8);
+  font-size: 12px;
+  line-height: 1.2;
+}
+
+/* نوار جستجو */
+.search-container {
+  flex: 1;
+  max-width: 400px;
+  margin: 0 24px;
+}
+
+.blog-search .ant-input-group .ant-input {
+  border-radius: 20px 0 0 20px;
+  border: none;
+}
+
+.blog-search .ant-input-group .ant-btn {
+  border-radius: 0 20px 20px 0;
+  border: none;
+  background: #fff;
+}
+
+/* منوی دسکتاپ */
+.desktop-menu {
+  flex: 2;
+  display: flex;
+  justify-content: center;
+}
+
+.header-menu {
+  border-bottom: none;
+  background: transparent;
+  min-width: 400px;
+}
+
+.header-menu .ant-menu-item,
+.header-menu .ant-menu-submenu {
+  color: white !important;
+  font-weight: 500;
+  border-bottom: 2px solid transparent;
+  transition: all 0.3s ease;
+}
+
+.header-menu .ant-menu-item:hover,
+.header-menu .ant-menu-submenu:hover {
+  color: #fff !important;
+  border-bottom-color: rgba(255, 255, 255, 0.5);
+}
+
+.header-menu .ant-menu-item-selected {
+  color: #fff !important;
+  border-bottom-color: #fff;
+}
+
+/* بخش کاربر */
+.user-section {
+  flex-shrink: 0;
+}
+
+.login-btn {
+  color: white;
+  border-color: rgba(255, 255, 255, 0.5);
+}
+
+.login-btn:hover {
+  color: #667eea;
+  background: white;
+  border-color: white;
+}
+
+.register-btn {
+  background: rgba(255, 255, 255, 0.2);
+  border-color: rgba(255, 255, 255, 0.5);
+}
+
+.register-btn:hover {
+  background: white;
+  color: #667eea;
+  border-color: white;
+}
+
+.user-avatar {
+  background: rgba(255, 255, 255, 0.3);
+  cursor: pointer;
+}
+
+/* دکمه منوی موبایل */
+.mobile-menu-button {
+  display: none;
+}
+
+.menu-toggle {
+  color: white;
+  font-size: 18px;
+}
+
+/* منوی موبایل */
+.mobile-drawer .ant-drawer-header {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  border-bottom: none;
+}
+
+.mobile-drawer .ant-drawer-title {
+  color: white;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 600;
+}
+
+.mobile-drawer .ant-drawer-body {
+  padding: 0;
+}
+
+.mobile-search {
+  padding: 16px;
+  background: #fafafa;
+}
+
+.mobile-menu {
+  border-right: none;
+}
+
+.mobile-user-section {
+  padding: 16px;
+}
+
+/* طراحی ریسپانسیو */
+@media (max-width: 1024px) {
+  .blog-header {
+    padding: 0 16px;
+  }
+  
+  .search-container {
+    margin: 0 16px;
+    max-width: 300px;
+  }
+}
+
+@media (max-width: 768px) {
+  .blog-header {
+    padding: 0 12px;
+    height: 70px;
+  }
+  
+  .desktop-menu,
+  .search-container,
+  .user-section {
+    display: none;
+  }
+  
+  .mobile-menu-button {
+    display: block;
+  }
+  
+  .blog-title h1 {
+    font-size: 18px;
+  }
+  
+  .blog-title p {
+    font-size: 11px;
+  }
+  
+  .logo {
+    width: 35px;
+    height: 35px;
+    font-size: 18px;
+  }
+}
+
+@media (max-width: 480px) {
+  .blog-header {
+    padding: 0 8px;
+  }
+  
+  .blog-title h1 {
+    font-size: 16px;
+  }
+  
+  .blog-title p {
+    display: none;
+  }
+}
+
+/* انیمیشن‌ها */
+.blog-header {
+  animation: slideDown 0.5s ease;
+}
+
+@keyframes slideDown {
+  from {
+    transform: translateY(-100%);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+/* هاور افکت برای آیتم‌های منو */
+.header-menu .ant-menu-item::after,
+.header-menu .ant-menu-submenu::after {
+  display: none;
+}
